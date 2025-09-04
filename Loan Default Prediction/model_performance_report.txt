@@ -1,0 +1,20 @@
+LOAN DEFAULT PREDICTION MODEL - PERFORMANCE REPORT
+==================================================
+
+Model Type: XGBoost Classifier
+Training Date: 2025-09-04 10:14:45.982652
+
+PERFORMANCE METRICS:
+--------------------
+accuracy: 0.971
+roc_auc: 0.9269560114584862
+cv_mean_accuracy: 0.9692500000000001
+cv_std_accuracy: 0.0023184046238739426
+best_hyperparameters: {'classifier__learning_rate': 0.2, 'classifier__max_depth': 7, 'classifier__n_estimators': 200, 'classifier__subsample': 0.9}
+training_samples: 8000
+testing_samples: 2000
+total_features: 9
+default_rate: 3.3300000000000005
+
+Cross-validation scores: [0.969375, 0.969375, 0.965, 0.970625, 0.971875]
+Best hyperparameters: {'classifier__learning_rate': 0.2, 'classifier__max_depth': 7, 'classifier__n_estimators': 200, 'classifier__subsample': 0.9}
